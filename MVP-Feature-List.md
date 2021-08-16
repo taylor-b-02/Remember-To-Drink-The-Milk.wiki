@@ -1,6 +1,6 @@
 Welcome to the Remember-The-Milk wiki!
 
-Login/signup
+# Login/signup
 Task (exercise, meditation, mindfulness, music, reading)
 list (water intake, shopping list, personal, family, mental/physical)
 search (searches both your list and contact list)
@@ -12,7 +12,7 @@ daily water intake (template)
 medication
 exercise
 
-bonus:
+# bonus:
 set goals
 tracking data values(ex.# of times you go to the gym) private/public
 challenge list (be able challenge friends, team challenge)
