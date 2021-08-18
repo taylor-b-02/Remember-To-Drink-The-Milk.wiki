@@ -64,5 +64,19 @@ I can search for either contacts, tasks, or lists.
 So that I can quickly access specific contacts, tasks, and lists.
 
 User Story 7:
-As a logged in user, I want to be able to 
+As a logged in user, I want to be able to check off items as complete.  When I am on the /list/:id I should be able to click a button/checkbox to mark as complete.  Marked as complete has the option to delete, but visually shows completed.
+NOTE: This should be done dynamically
+
+User Story 8:
+As a logged in user, I want to be able to edit my tasks.
+When I am on the /lists page:
+I can click the edit button that is next to the task I want to edit.  This should change the task to the updated task.
+
+User Story 9:
+As a logged in user, I want to be able to edit the name of my lists.
+When I am on the /home page:
+I can click on the edit button this is next to the list name I want to edit.  This should change the list name to the updated list name.
+
+User Story 10:
+As a logged in user
 
