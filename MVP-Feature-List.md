@@ -23,5 +23,7 @@ newsfeed?
 can make tasks for friends and vice versa
 celebration animation when you mark off a task 
 
+AUTO GENERATED TASKS
+
 
 
