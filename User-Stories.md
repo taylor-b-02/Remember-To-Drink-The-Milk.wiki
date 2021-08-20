@@ -29,53 +29,63 @@ User Stories Wiki Page
   _Note: Logging in will use session based authentication_
 
 ### **Demo User**
-As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-When I'm on either the /signup or /login pages:
-I can click on a Demo User button to log me in and allow me access as a normal user.
-So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As an unregistered and unauthorized user, I would like an easy to find button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+    * When I'm on either the `/signup` or `/login` pages:
+        * I can click on a Demo User button to log me in and allow me access as a normal user.
+            * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### **Log Out**
-As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-While on any page of the site:
-I can log out of my account and be redirected to the landing page.(/)
-So that I can easily log out to keep my information secure.
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+    * While on any page of the site:
+        * I can log out of my account and be redirected to the landing page `/`, which will have prompts for logging in.
+            * So that I can easily log out to keep my information secure.
 
 ### **Create Lists**
-As a logged in user, I want to be able to create new lists.
-When I'm on the /home page:
-I can write and submit a new list. (/list/listId)
-So that I can record my stored my tasks.
-(one list has many tasks)
+* As a logged in user, I want to be able to create new lists.
+    * When I'm on the /home page:
+        * I can write and submit a new list. (/list/listId)
+            * So that I can record my stored my tasks.
+                
+                _Note: one list has many tasks_
 
 ### **Create Tasks**
-As a logged in user, I want to be able to create new tasks.
-When I'm on the /list/listId page:
-I can write and submit a new task. 
-So that I can record my stored my tasks.
-(one task can have many lists)
+* As a logged in user, I want to be able to create new tasks.
+    * When I'm on the /list/listId page:
+        * I can write and submit a new task. 
+            * So that I can record my stored my tasks.
+
+                _Note: one task can have many lists_
 
 ###  Search
-As a logged in user, I want to be able to search through my contacts, tasks, and lists.
-When I'm on the /home page:
-I can search for either contacts, tasks, or lists.
-So that I can quickly access specific contacts, tasks, and lists.
+* As a logged in user, I want to be able to search through my contacts, tasks, and lists.
+    * When I'm on the /home page:
+        * I can search for either contacts, tasks, or lists.
+            * So that I can quickly access specific contacts, tasks, and lists.
 
 ### (Un)Check Items as Complete
-As a logged in user, I want to be able to check off items as complete.  When I am on the /list/:id I should be able to click a button/checkbox to mark as complete.  Marked as complete has the option to delete, but visually shows completed.
-NOTE: This should be done dynamically
+* As a logged in user, I want to be able to check off items as complete.
+    * When I am on the `/list/:id`:
+        * I should be able to click a button/checkbox to mark as complete.
+                
+            _Note: Marked as complete has the option to delete, but visually shows completed._
+
+  _Note: This should be done dynamically_
 
 ### Edit Tasks
-As a logged in user, I want to be able to edit my tasks.
-When I am on the /lists page:
-I can click the edit button that is next to the task I want to edit.  This should change the task to the updated task.
+* As a logged in user, I want to be able to edit my tasks.
+    * When I am on the /lists page:
+        * I can click the edit button that is next to the task I want to edit.
+
+            _Note: This should change the task to the updated task._
 
 ### Edit List Names
-As a logged in user, I want to be able to edit the name of my lists.
-When I am on the /home page:
-I can click on the edit button this is next to the list name I want to edit.  This should change the list name to the updated list name.
+* As a logged in user, I want to be able to edit the name of my lists.
+    * When I am on the /home page:
+        * I can click on the edit button this is next to the list name I want to edit.
+            _Note: This should change the list name to the updated list name._
 
 ### Edit User Information
-As a logged in user, I want to be able to edit user information.
-When I am on the list page, I can click on "profile" on my nav bar.
-I can click on the edit button to edit the whole profile
+* As a logged in user, I want to be able to edit user information.
+    * When I am on the list page, I can click on "profile" on my nav bar.
+        * I can click on the edit button to edit the whole profile
 
