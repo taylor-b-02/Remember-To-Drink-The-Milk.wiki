@@ -7,7 +7,7 @@
 
 ### [Interactive Schema](https://drawsql.app/aurata/diagrams/remember-the-milk)
 
-# ****Users
+## Users
 | column name | data type | details                  |
 |-------------|-----------|--------------------------|
 | id          | integer   | not null, primary key    |
@@ -18,8 +18,9 @@
 | weight      | int       | not null                 |
 | created_at  | datetime  | not null                 |
 | updated_at  | datetime  | not null                 |
+* index on email, unique: true
 
-
+## Extra Owners
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | extraOwnerId | integer   | not null, foreign key |
