@@ -21,12 +21,12 @@ User Stories Wiki Page
     * When I enter invalid data on the log-up form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid 
           entries (except my password).
-        * So that I can try again without needing to refill forms I entered valid data into.
-          `/login` route to login
-unregistered and unauthorized user:
-If I happen to login with and email or username that is not yet in the system, I will get an error message saying "this email does not exist"
-If I happen to login with the wrong password, I will get an error message saying "Invalid password"
-Logging in will use session based authentication
+            * So that I can try again without needing to refill forms I entered valid data into.
+        * If I happen to login with and email or username that is not yet in the system, I will get an error message saying 
+          "this email does not exist"
+        * If I happen to login with the wrong password, I will get an error message saying "Invalid password"
+
+  _Note: Logging in will use session based authentication_
 
 ### **Demo User**
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
