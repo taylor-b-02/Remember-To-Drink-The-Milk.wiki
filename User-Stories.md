@@ -57,7 +57,7 @@ I can write and submit a new task.
 So that I can record my stored my tasks.
 (one task can have many lists)
 
-User Story 6:
+User Story 6: Bonus
 As a logged in user, I want to be able to search through my contacts, tasks, and lists.
 When I'm on the /home page:
 I can search for either contacts, tasks, or lists.
@@ -78,5 +78,7 @@ When I am on the /home page:
 I can click on the edit button this is next to the list name I want to edit.  This should change the list name to the updated list name.
 
 User Story 10:
-As a logged in user
+As a logged in user, I want to be able to edit user information.
+When I am on the list page, I can click on "profile" on my nav bar.
+I can click on the edit button to edit the whole profile
 
