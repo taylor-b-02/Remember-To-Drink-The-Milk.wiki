@@ -1,4 +1,4 @@
-``### Database Schema
+### `Database Schema`
 ***
 
 ![](https://github.com/taylor-b-02/Remember-The-Milk/blob/main/drawSQL-export-2021-08-20_11_26.png)
@@ -18,15 +18,17 @@
 | weight      | int       | not null                 |
 | created_at  | datetime  | not null                 |
 | updated_at  | datetime  | not null                 |
-*`unique: true`
+
+* `unique: true`
 
 ## `Extra Owners`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | extraOwnerId | integer   | not null, foreign key |
 | listId       | integer   | not null, foreign key |
-*`extraOwnerId` references `Users` table
-*`listId` references `Lists` table
+
+* `extraOwnerId` references `Users` table
+* `listId` references `Lists` table
 
 ## `Tasks`
 | column name | data type | details               |
@@ -38,6 +40,7 @@
 | listId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
 * `userId` references `Users` table
 * `listId` references `Lists` table
 
@@ -47,4 +50,5 @@
 | id           | integer   | not null, primary key |
 | name         | string    | not null              |
 | ownerId      | integer   | not null, foreign key |
+
 * `ownerId` references `Users` table
