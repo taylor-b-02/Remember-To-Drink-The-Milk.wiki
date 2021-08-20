@@ -13,15 +13,16 @@ User Stories Wiki Page
         * So that I can try again without needing to refill forms I entered valid data into.
 
 ### **Login**
-As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-When I'm on the /login page:
- I would like to be able to enter my email or username and password on a clearly laid out form.
- I would like the website to log me in upon successful completion of the lob-up form.
-So that I can seamlessly access the site's functionality
-When I enter invalid data on the log-up form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data into.
-/login route to login
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+    * When I'm on the `/login` page:
+        * I would like to be able to enter my email or username and password on a clearly laid out form.
+        * I would like the website to log me in upon successful completion of the lob-up form.
+            * So that I can seamlessly access the site's functionality
+    * When I enter invalid data on the log-up form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid 
+          entries (except my password).
+        * So that I can try again without needing to refill forms I entered valid data into.
+          `/login` route to login
 unregistered and unauthorized user:
 If I happen to login with and email or username that is not yet in the system, I will get an error message saying "this email does not exist"
 If I happen to login with the wrong password, I will get an error message saying "Invalid password"
