@@ -25,3 +25,11 @@
 |--------------|-----------|-----------------------|
 | extraOwnerId | integer   | not null, foreign key |
 | listId       | integer   | not null, foreign key |
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| isComplete  | boolean   | not null              |
+| message     | string    | not null              |
+| userId      | integer   | not null, foreign key |
+| listId      | integer   | not null, foreign key |
