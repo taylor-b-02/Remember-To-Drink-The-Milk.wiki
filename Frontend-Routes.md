@@ -5,7 +5,6 @@ This page displays a log in form
 * `GET /login`
 * `POST /login`
 
-
 ### `/signup`
 #### Sign up page
 This page displays a sign in form
@@ -48,3 +47,9 @@ This page allows the user to edit their profile
 #### Allow someone to navigate through the page without signing in/ erase all information when logged out
 This page allows the user to create a demo profile
 * `GET /demoUser(/lists,/tasks)`
+
+Backend Routes
+### `/searchResults`
+#### Be able to search
+This page shows the results for the search bar submission
+* `GET /search results {query="whatever you searched"} ex.(search?q=anything)
