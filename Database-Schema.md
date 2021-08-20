@@ -26,6 +26,7 @@
 | extraOwnerId | integer   | not null, foreign key |
 | listId       | integer   | not null, foreign key |
 
+## Tasks
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -34,7 +35,9 @@
 | userId      | integer   | not null, foreign key |
 | listId      | integer   | not null, foreign key |
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| followedId  | integer   | not null, foreign key |
-| followerId  | integer   | not null, foreign key |
+## Lists
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| name         | varchar   | not null              |
+| ownerId      | integer   | not null, foreign key |
