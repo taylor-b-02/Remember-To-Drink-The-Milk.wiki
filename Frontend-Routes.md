@@ -21,10 +21,15 @@ This page displays a _'cute stuff'_ with buttons for signup and logging in
 This page displays a list with all its tasks
 * `GET /list/:id`
 
-### `/list`
+### `/lists/create`
 #### List creation form
 This page displays a form for list creation
 * `POST /list`
+
+### `/lists`
+#### List creation form
+This page displays an organized list of all the users lists.  This is the users homepage.
+* `GET /list`
 
 ### `/list/:id/tasks`
 #### Task creation/edit/delete Page
@@ -48,7 +53,7 @@ This page allows the user to edit their profile
 This page allows the user to create a demo profile
 * `GET /demoUser(/lists,/tasks)`
 
-Backend Routes
+
 ### `/searchResults`
 #### Be able to search
 This page shows the results for the search bar submission
