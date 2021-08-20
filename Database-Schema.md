@@ -1,2 +1,2 @@
-![](https://imgur.com/a/N5WiMer)schema
+![](https://imgur.com/0NZOllg)schema
 (https://drawsql.app/aurata/diagrams/remember-the-milk)
