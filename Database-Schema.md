@@ -33,3 +33,8 @@
 | message     | string    | not null              |
 | userId      | integer   | not null, foreign key |
 | listId      | integer   | not null, foreign key |
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| followedId  | integer   | not null, foreign key |
+| followerId  | integer   | not null, foreign key |
