@@ -28,7 +28,7 @@ This page displays a form for list creation
 * `POST /list`
 
 ### `/list/:id/tasks`
-#### Log in Page
+#### Task creation/edit/delete Page
 This page allows for the creation of tasks, as well as editing and deleting tasks
 * `POST /list/:id/tasks`
 * `PATCH /list/:id/tasks/:id`
