@@ -6,3 +6,14 @@
 ***
 
 ### [Interactive Schema](https://drawsql.app/aurata/diagrams/remember-the-milk)
+
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | not null, primary key    |
+| username    | varchar   | not null, unique         |
+| age         | smallInt  | not null                 |
+| email       | varchar   | not null,indexed, unique |
+| password    | varchar   | not null                 |
+| weight      | int       | not null                 |
+| created_at  | datetime  | not null                 |
+| updated_at  | datetime  | not null                 |
