@@ -25,8 +25,8 @@
 |--------------|-----------|-----------------------|
 | extraOwnerId | integer   | not null, foreign key |
 | listId       | integer   | not null, foreign key |
-* extraOwnerId references `Users` table
-*listId references `Lists` table
+*`extraOwnerId` references `Users` table
+*`listId` references `Lists` table
 
 ## `Tasks`
 | column name | data type | details               |
@@ -38,7 +38,7 @@
 | listId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* userId references `Users` table
+* `userId` references `Users` table
 * `listId` references `Lists` table
 
 ## `Lists`
