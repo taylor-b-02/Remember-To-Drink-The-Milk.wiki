@@ -7,6 +7,7 @@
 
 ### [Interactive Schema](https://drawsql.app/aurata/diagrams/remember-the-milk)
 
+# ****Users
 | column name | data type | details                  |
 |-------------|-----------|--------------------------|
 | id          | integer   | not null, primary key    |
