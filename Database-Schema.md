@@ -17,3 +17,9 @@
 | weight      | int       | not null                 |
 | created_at  | datetime  | not null                 |
 | updated_at  | datetime  | not null                 |
+
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| extraOwnerId | integer   | not null, foreign key |
+| listId       | integer   | not null, foreign key |
