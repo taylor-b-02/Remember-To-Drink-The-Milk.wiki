@@ -7,7 +7,7 @@ Welcome to the Remember-The-Milk wiki!
 
 3. search (searches both your list, tasks, and or contact list)
 
-4. List summary 
+4. List summary  (time, num tasks, num completed)
 
 # bonus:
 set goals
