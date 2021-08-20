@@ -42,15 +42,15 @@ User Stories Wiki Page
 
 ### **Create Lists**
 * As a logged in user, I want to be able to create new lists.
-    * When I'm on the /home page:
-        * I can write and submit a new list. (/list/listId)
+    * When I'm on the `/home` page:
+        * I can write and submit a new list. `/list/:listId`
             * So that I can record my stored my tasks.
                 
                 _Note: one list has many tasks_
 
 ### **Create Tasks**
 * As a logged in user, I want to be able to create new tasks.
-    * When I'm on the /list/listId page:
+    * When I'm on the `/list/:listId` page:
         * I can write and submit a new task. 
             * So that I can record my stored my tasks.
 
@@ -58,7 +58,7 @@ User Stories Wiki Page
 
 ###  Search
 * As a logged in user, I want to be able to search through my contacts, tasks, and lists.
-    * When I'm on the /home page:
+    * When I'm on the `/home` page:
         * I can search for either contacts, tasks, or lists.
             * So that I can quickly access specific contacts, tasks, and lists.
 
