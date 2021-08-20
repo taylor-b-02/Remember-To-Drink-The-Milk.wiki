@@ -73,19 +73,19 @@ User Stories Wiki Page
 
 ### Edit Tasks
 * As a logged in user, I want to be able to edit my tasks.
-    * When I am on the /lists page:
+    * When I am on the `/lists` page:
         * I can click the edit button that is next to the task I want to edit.
 
             _Note: This should change the task to the updated task._
 
 ### Edit List Names
 * As a logged in user, I want to be able to edit the name of my lists.
-    * When I am on the /home page:
+    * When I am on the `/home` page:
         * I can click on the edit button this is next to the list name I want to edit.
             _Note: This should change the list name to the updated list name._
 
 ### Edit User Information
 * As a logged in user, I want to be able to edit user information.
-    * When I am on the list page, I can click on "profile" on my nav bar.
+    * When I am on the `/list/:id` page, I can click on "profile" on my nav bar.
         * I can click on the edit button to edit the whole profile
 
