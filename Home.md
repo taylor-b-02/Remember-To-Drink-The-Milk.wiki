@@ -1,7 +1,7 @@
 ## Welcome to the Remember-The-Milk wiki!
 This web app will be based off of [Remember The Milk](https://www.rememberthemilk.com/).
 
-RemeberThe(Health/SelfCare/You/Me) is a self-care centric task list app that enables users to track daily tasks or habits that relate to the user living their healthiest life.
+RememberThe(Health/SelfCare/You/Me) is a self-care centric task list app that enables users to track daily tasks or habits that relate to the user living their healthiest life.
 
 ## [Feature List](https://github.com/taylor-b-02/Remember-The-Milk/wiki/MVP-Feature-List)
 List of features required for the minimum viable product (MVP).
