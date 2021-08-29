@@ -20,30 +20,12 @@ Welcome to the Remember-The-Milk wiki!
 * Logged in users can mark tasks as "complete".
 
 # 5. Search
-* Logged in users can search lists, tasks, or contact list.
-* Users can view search results with links to redirect to each result.
+* Logged in users can search lists and tasks.
+* Users can view search results with links to redirect back to the user-home.
 
 # 6. List Summary
 * Logged in users can view specific details of a list.
 > Tasks, completion status, date, time, number of tasks, number completed
-
-
-# BONUS:
-* Set goals.
-
-* Be able to add a friend.
-
-* Tracking data values(ex.# of times you go to the gym) private/public.
-
-* Challenge list (be able challenge friends, team challenge).
-
-* Newsfeed
-
-* Can make tasks for friends and vice versa.
-
-* Celebration animation when you mark off a task.
-
-* Auto generated tasks.
 
 
 
